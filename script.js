@@ -42,7 +42,7 @@ const BUSINESS_CITY = "[kerala]";
 document.querySelector("#delivery-city").textContent = `Within ${BUSINESS_CITY}`;
 const whatsappLink = document.querySelector("#whatsapp-link");
 
-if (WHATSAPP_NUMBER !== "91XXXXXXXXXX") {
+if (WHATSAPP_NUMBER !== "7736120408") {
   const message = encodeURIComponent("Hi MELT! I'd like to enquire about placing an order.");
   whatsappLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
 } else {
