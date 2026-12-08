@@ -36,8 +36,8 @@ filterButtons.forEach((button) => {
 });
 
 // EDIT THESE TWO VALUES BEFORE PUBLISHING THE WEBSITE.
-const WHATSAPP_NUMBER = "91XXXXXXXXXX"; // Country code + number, digits only.
-const BUSINESS_CITY = "[YOUR CITY]";
+const WHATSAPP_NUMBER = "7736120408"; // Country code + number, digits only.
+const BUSINESS_CITY = "[kerala]";
 
 document.querySelector("#delivery-city").textContent = `Within ${BUSINESS_CITY}`;
 const whatsappLink = document.querySelector("#whatsapp-link");
